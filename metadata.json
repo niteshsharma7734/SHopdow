@@ -1,0 +1,6 @@
+{
+  "name": "Maison Aurelia",
+  "description": "Luxury international e-commerce storefront for Swiss horology, fine fragrance, artisanal leathercraft, and architectural objects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
